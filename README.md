@@ -7,8 +7,8 @@ A recreation of Haxor1337's Hardware Tycoon, using Godot 4 as its engine to repl
 
 ## Development
 1. Install Git and Godot if you haven't already
-2. In a terminal, enter `git clone https://github.com/needmorepaper/hwtycoon`
-3. Open project in Godot v4.4.x
+2. In a terminal, enter `git clone https://github.com/MasDayat1999/hwtycoonnew`
+3. Open project in Godot v4.8.x
 
 ## Credits
 ### Original credits
@@ -16,6 +16,7 @@ A recreation of Haxor1337's Hardware Tycoon, using Godot 4 as its engine to repl
 * Senzo - artist/designer
 * Valerie - company logos
 * [Thes_Gunslingers](https://itch.io/profile/thes-gunslingers) - exclusive Moore's Jazz and Moore's Menu Music tracks and sound effects
+* [l0ji](https://github.com/l0ji/hwtycoon) - For the port to godot
 ### Remake credits
 * [Penny](https://github.com/noobdealer) - Project lead
 * Contributors - Contributions to the project
