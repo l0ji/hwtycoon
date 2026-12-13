@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://kh7y8ogmikim"]
+[gd_scene format=3 uid="uid://kh7y8ogmikim"]
 
 [ext_resource type="FontFile" uid="uid://bqtj7evfr2o24" path="res://resources/font/lato-regular-webfont.ttf" id="1_llsvi"]
 [ext_resource type="FontFile" uid="uid://dn6eeashribl" path="res://resources/font/lato-light-webfont.ttf" id="2_hcbrt"]
 
-[node name="ConsolePanel" type="Control"]
+[node name="ConsolePanel" type="Control" unique_id=623344503]
 layout_mode = 3
 anchor_right = 0.25
 anchor_bottom = 0.278
@@ -11,7 +11,7 @@ offset_bottom = -0.128021
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ConsoleInput" type="LineEdit" parent="."]
+[node name="ConsoleInput" type="LineEdit" parent="." unique_id=455401523]
 layout_mode = 0
 offset_top = 128.0
 offset_right = 256.0
@@ -19,7 +19,7 @@ offset_bottom = 160.0
 theme_override_fonts/font = ExtResource("1_llsvi")
 theme_override_font_sizes/font_size = 12
 
-[node name="ConsoleOutput" type="TextEdit" parent="."]
+[node name="ConsoleOutput" type="TextEdit" parent="." unique_id=1728716511]
 layout_mode = 0
 offset_right = 256.0
 offset_bottom = 128.0

@@ -16,7 +16,6 @@ A recreation of Haxor1337's Hardware Tycoon, using Godot 4 as its engine to repl
 * Senzo - artist/designer
 * Valerie - company logos
 * [Thes_Gunslingers](https://itch.io/profile/thes-gunslingers) - exclusive Moore's Jazz and Moore's Menu Music tracks and sound effects
-* [l0ji](https://github.com/l0ji/hwtycoon) - For the port to godot
 ### Remake credits
 * [Penny](https://github.com/noobdealer) - Project lead
 * Contributors - Contributions to the project

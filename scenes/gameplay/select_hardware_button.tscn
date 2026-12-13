@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://wxkkbod6018q"]
+[gd_scene format=3 uid="uid://wxkkbod6018q"]
 
 [ext_resource type="Texture2D" uid="uid://vk5vyae4yroi" path="res://resources/imported_resources/hardw_cpu-sheet0.png" id="1_4v2a2"]
 [ext_resource type="Script" uid="uid://cys2ow3ogbgwq" path="res://scripts/gameplay/new_hardware/select_hardware_button.gd" id="1_cm1kh"]
@@ -20,14 +20,14 @@ corner_radius_top_right = 2
 corner_radius_bottom_right = 2
 corner_radius_bottom_left = 2
 
-[node name="SelectHardwareButton" type="MarginContainer"]
+[node name="SelectHardwareButton" type="MarginContainer" unique_id=446813726]
 script = ExtResource("1_cm1kh")
 
-[node name="BoxContainer" type="BoxContainer" parent="."]
+[node name="BoxContainer" type="BoxContainer" parent="." unique_id=1888840867]
 layout_mode = 2
 vertical = true
 
-[node name="TextureButton" type="TextureButton" parent="BoxContainer"]
+[node name="TextureButton" type="TextureButton" parent="BoxContainer" unique_id=691235996]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
@@ -35,7 +35,7 @@ texture_normal = ExtResource("1_4v2a2")
 texture_hover = ExtResource("2_cm1kh")
 stretch_mode = 5
 
-[node name="RichTextLabel" type="RichTextLabel" parent="BoxContainer"]
+[node name="RichTextLabel" type="RichTextLabel" parent="BoxContainer" unique_id=1799743323]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/default_color = Color(0, 0, 0, 1)
@@ -50,7 +50,7 @@ autowrap_mode = 0
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ProgressBar" type="ProgressBar" parent="BoxContainer"]
+[node name="ProgressBar" type="ProgressBar" parent="BoxContainer" unique_id=556142275]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 8)
 layout_mode = 2

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c0v20xcb1xo7s"]
 
-[node name="Research" type="Control"]
+[node name="Research" type="Control" unique_id=49900307]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0

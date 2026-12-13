@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://b4kmsubsf48aa"]
+[gd_scene format=3 uid="uid://b4kmsubsf48aa"]
 
 [ext_resource type="FontFile" uid="uid://ces8cy0k1egmf" path="res://resources/font/lato-bold-webfont.ttf" id="1_wfmvs"]
 [ext_resource type="Script" uid="uid://bsm2an2olnyw5" path="res://scripts/gameplay/dropdown_button.gd" id="2_w3jdf"]
@@ -36,7 +36,7 @@ Button/styles/hover = SubResource("StyleBoxFlat_mesn4")
 Button/styles/normal = SubResource("StyleBoxFlat_525vb")
 Button/styles/pressed = SubResource("StyleBoxFlat_xlk1i")
 
-[node name="DropdownButton" type="Button"]
+[node name="DropdownButton" type="Button" unique_id=635302835]
 custom_minimum_size = Vector2(260, 40)
 offset_right = 260.0
 offset_bottom = 43.0
