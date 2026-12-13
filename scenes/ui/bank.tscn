@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://hh1oqra3j5d1"]
+[gd_scene format=3 uid="uid://hh1oqra3j5d1"]
 
 [ext_resource type="Theme" uid="uid://vwsfko7qnse1" path="res://resources/theme/ui.tres" id="1_nsg45"]
 [ext_resource type="Texture2D" uid="uid://dmmys4x51jukd" path="res://resources/imported_resources/hardw_x-sheet0.png" id="2_ttvuc"]
@@ -11,7 +11,7 @@ font_size = 24
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kylri"]
 bg_color = Color(0.85098, 0.85098, 0.85098, 1)
 
-[node name="Bank" type="Control"]
+[node name="Bank" type="Control" unique_id=1081215508]
 layout_mode = 3
 anchor_right = 0.422
 anchor_bottom = 0.773
@@ -20,20 +20,20 @@ offset_bottom = -0.248047
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Panel" type="Panel" parent="."]
+[node name="Panel" type="Panel" parent="." unique_id=761322555]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme = ExtResource("1_nsg45")
 
-[node name="ColorRect" type="ColorRect" parent="Panel"]
+[node name="ColorRect" type="ColorRect" parent="Panel" unique_id=1590063219]
 layout_mode = 0
 offset_right = 432.0
 offset_bottom = 48.0
 color = Color(0.392157, 0.709804, 0.964706, 1)
 
-[node name="TextureButton" type="TextureButton" parent="Panel/ColorRect"]
+[node name="TextureButton" type="TextureButton" parent="Panel/ColorRect" unique_id=1566060619]
 layout_mode = 0
 offset_left = 20.0
 offset_top = 13.0
@@ -45,7 +45,7 @@ texture_hover = ExtResource("2_ttvuc")
 texture_disabled = ExtResource("2_ttvuc")
 texture_focused = ExtResource("2_ttvuc")
 
-[node name="Label" type="Label" parent="Panel/ColorRect"]
+[node name="Label" type="Label" parent="Panel/ColorRect" unique_id=816161078]
 layout_mode = 0
 offset_left = 64.0
 offset_top = 6.0
@@ -54,25 +54,25 @@ offset_bottom = 41.0
 text = "Bank"
 label_settings = SubResource("LabelSettings_r2otj")
 
-[node name="Loans" type="Control" parent="Panel"]
+[node name="Loans" type="Control" parent="Panel" unique_id=666760334]
 anchors_preset = 0
 offset_top = 88.0
 offset_right = 432.0
 offset_bottom = 444.0
 
-[node name="Taxes" type="Control" parent="Panel"]
+[node name="Taxes" type="Control" parent="Panel" unique_id=8718658]
 anchors_preset = 0
 offset_top = 88.0
 offset_right = 432.0
 offset_bottom = 444.0
 
-[node name="Other" type="Control" parent="Panel"]
+[node name="Other" type="Control" parent="Panel" unique_id=1166126307]
 anchors_preset = 0
 offset_top = 88.0
 offset_right = 432.0
 offset_bottom = 444.0
 
-[node name="Button" type="Button" parent="Panel"]
+[node name="Button" type="Button" parent="Panel" unique_id=1440783216]
 layout_mode = 0
 offset_top = 48.0
 offset_right = 144.0
@@ -81,7 +81,7 @@ theme = ExtResource("1_nsg45")
 theme_override_styles/hover = SubResource("StyleBoxFlat_kylri")
 text = "Loans"
 
-[node name="Button2" type="Button" parent="Panel"]
+[node name="Button2" type="Button" parent="Panel" unique_id=359788827]
 layout_mode = 0
 offset_left = 144.0
 offset_top = 48.0
@@ -91,7 +91,7 @@ theme = ExtResource("1_nsg45")
 theme_override_styles/hover = SubResource("StyleBoxFlat_kylri")
 text = "Taxes"
 
-[node name="Button3" type="Button" parent="Panel"]
+[node name="Button3" type="Button" parent="Panel" unique_id=952770130]
 layout_mode = 0
 offset_left = 288.0
 offset_top = 48.0

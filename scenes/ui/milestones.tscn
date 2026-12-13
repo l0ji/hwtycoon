@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b4f4b1nynnygp"]
 
-[node name="Milestones" type="Control"]
+[node name="Milestones" type="Control" unique_id=2094127158]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0

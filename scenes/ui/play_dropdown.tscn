@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://cgd7iowcmkxgj"]
+[gd_scene format=3 uid="uid://cgd7iowcmkxgj"]
 
 [ext_resource type="FontFile" uid="uid://ces8cy0k1egmf" path="res://resources/font/lato-bold-webfont.ttf" id="1_lhyy3"]
 
@@ -46,7 +46,7 @@ Button/fonts/font = ExtResource("1_lhyy3")
 Button/styles/hover = SubResource("StyleBoxFlat_cqiok")
 Button/styles/normal = SubResource("StyleBoxFlat_fmqyl")
 
-[node name="Control" type="Control"]
+[node name="Control" type="Control" unique_id=1710374567]
 visible = false
 layout_mode = 3
 anchor_right = 0.187
@@ -57,13 +57,13 @@ grow_horizontal = 2
 grow_vertical = 2
 script = SubResource("GDScript_8rdkw")
 
-[node name="DropdownButtonContainer" type="Panel" parent="."]
+[node name="DropdownButtonContainer" type="Panel" parent="." unique_id=2052727144]
 layout_mode = 0
 offset_right = 192.0
 offset_bottom = 224.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_qsvrb")
 
-[node name="NewHardware" type="Button" parent="DropdownButtonContainer"]
+[node name="NewHardware" type="Button" parent="DropdownButtonContainer" unique_id=1654256574]
 layout_mode = 0
 offset_right = 192.0
 offset_bottom = 32.0
@@ -72,7 +72,7 @@ theme = SubResource("Theme_n1alu")
 text = "New Hardware"
 alignment = 0
 
-[node name="Research" type="Button" parent="DropdownButtonContainer"]
+[node name="Research" type="Button" parent="DropdownButtonContainer" unique_id=1659952908]
 layout_mode = 0
 offset_top = 32.0
 offset_right = 192.0
@@ -81,7 +81,7 @@ theme = SubResource("Theme_n1alu")
 text = "R&D"
 alignment = 0
 
-[node name="Products" type="Button" parent="DropdownButtonContainer"]
+[node name="Products" type="Button" parent="DropdownButtonContainer" unique_id=541667044]
 layout_mode = 0
 offset_top = 64.0
 offset_right = 192.0
@@ -90,7 +90,7 @@ theme = SubResource("Theme_n1alu")
 text = "Products"
 alignment = 0
 
-[node name="Companies" type="Button" parent="DropdownButtonContainer"]
+[node name="Companies" type="Button" parent="DropdownButtonContainer" unique_id=230303216]
 layout_mode = 0
 offset_top = 96.0
 offset_right = 192.0
@@ -99,7 +99,7 @@ theme = SubResource("Theme_n1alu")
 text = "Companies"
 alignment = 0
 
-[node name="Milestones" type="Button" parent="DropdownButtonContainer"]
+[node name="Milestones" type="Button" parent="DropdownButtonContainer" unique_id=1292313126]
 layout_mode = 0
 offset_top = 128.0
 offset_right = 192.0
@@ -108,7 +108,7 @@ theme = SubResource("Theme_n1alu")
 text = "Milestones"
 alignment = 0
 
-[node name="Market" type="Button" parent="DropdownButtonContainer"]
+[node name="Market" type="Button" parent="DropdownButtonContainer" unique_id=1812397607]
 layout_mode = 0
 offset_top = 160.0
 offset_right = 192.0
@@ -117,7 +117,7 @@ theme = SubResource("Theme_n1alu")
 text = "Market"
 alignment = 0
 
-[node name="Bank" type="Button" parent="DropdownButtonContainer"]
+[node name="Bank" type="Button" parent="DropdownButtonContainer" unique_id=219139830]
 layout_mode = 0
 offset_top = 192.0
 offset_right = 192.0

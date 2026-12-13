@@ -1,4 +1,4 @@
-[gd_scene load_steps=58 format=3 uid="uid://lxoexalxabme"]
+[gd_scene format=3 uid="uid://lxoexalxabme"]
 
 [ext_resource type="Script" uid="uid://dbthdbrlnbdt" path="res://scripts/gameplay/gameplay.gd" id="1_bhmdk"]
 [ext_resource type="Texture2D" uid="uid://reywphfca0dl" path="res://resources/imported_resources/room1-sheet0.png" id="2_s5y6v"]
@@ -199,7 +199,7 @@ Button/styles/pressed = SubResource("StyleBoxFlat_6h3lr")
 
 [sub_resource type="ButtonGroup" id="ButtonGroup_pv71h"]
 
-[node name="Gameplay" type="MarginContainer"]
+[node name="Gameplay" type="MarginContainer" unique_id=953095450]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -207,11 +207,11 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_bhmdk")
 
-[node name="BackgroundColorRect" type="ColorRect" parent="."]
+[node name="BackgroundColorRect" type="ColorRect" parent="." unique_id=1680807760]
 layout_mode = 2
 color = Color(0.580392, 0.780392, 0.921569, 1)
 
-[node name="BackgroundButton" type="Button" parent="BackgroundColorRect"]
+[node name="BackgroundButton" type="Button" parent="BackgroundColorRect" unique_id=255312877]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -220,7 +220,7 @@ grow_horizontal = 2
 grow_vertical = 2
 flat = true
 
-[node name="OfficeMarginContainer" type="MarginContainer" parent="BackgroundColorRect/BackgroundButton"]
+[node name="OfficeMarginContainer" type="MarginContainer" parent="BackgroundColorRect/BackgroundButton" unique_id=1685055522]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -230,7 +230,7 @@ grow_vertical = 2
 theme_override_constants/margin_top = 80
 theme_override_constants/margin_bottom = 10
 
-[node name="OfficeTextureButton" type="TextureButton" parent="BackgroundColorRect/BackgroundButton/OfficeMarginContainer"]
+[node name="OfficeTextureButton" type="TextureButton" parent="BackgroundColorRect/BackgroundButton/OfficeMarginContainer" unique_id=1750570965]
 unique_name_in_owner = true
 layout_mode = 2
 texture_normal = ExtResource("2_s5y6v")
@@ -238,7 +238,7 @@ texture_click_mask = ExtResource("3_m6b5a")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="PauseMenuButtonMarginContainer" type="MarginContainer" parent="BackgroundColorRect"]
+[node name="PauseMenuButtonMarginContainer" type="MarginContainer" parent="BackgroundColorRect" unique_id=600382153]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 2
@@ -250,12 +250,12 @@ grow_vertical = 0
 theme_override_constants/margin_left = 8
 theme_override_constants/margin_bottom = 8
 
-[node name="PauseMenuButton" type="TextureButton" parent="BackgroundColorRect/PauseMenuButtonMarginContainer"]
+[node name="PauseMenuButton" type="TextureButton" parent="BackgroundColorRect/PauseMenuButtonMarginContainer" unique_id=1571644070]
 layout_mode = 2
 texture_normal = ExtResource("4_pv71h")
 texture_hover = ExtResource("13_vrqbj")
 
-[node name="PauseMenuMarginContainer" type="MarginContainer" parent="BackgroundColorRect"]
+[node name="PauseMenuMarginContainer" type="MarginContainer" parent="BackgroundColorRect" unique_id=606825176]
 unique_name_in_owner = true
 visible = false
 layout_mode = 1
@@ -266,11 +266,11 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("6_srvxn")
 
-[node name="BackdropColorRect" type="ColorRect" parent="BackgroundColorRect/PauseMenuMarginContainer"]
+[node name="BackdropColorRect" type="ColorRect" parent="BackgroundColorRect/PauseMenuMarginContainer" unique_id=1097543827]
 layout_mode = 2
 color = Color(0, 0, 0, 0.5)
 
-[node name="BackdropButton" type="Button" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect"]
+[node name="BackdropButton" type="Button" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect" unique_id=1398693549]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -279,7 +279,7 @@ grow_horizontal = 2
 grow_vertical = 2
 flat = true
 
-[node name="ColorRect" type="ColorRect" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton"]
+[node name="ColorRect" type="ColorRect" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton" unique_id=994229070]
 custom_minimum_size = Vector2(0, 40)
 layout_mode = 1
 anchors_preset = 12
@@ -291,7 +291,7 @@ grow_horizontal = 2
 grow_vertical = 0
 color = Color(0.129412, 0.588235, 0.952941, 1)
 
-[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect"]
+[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect" unique_id=647262908]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -300,12 +300,12 @@ grow_horizontal = 2
 grow_vertical = 2
 alignment = 1
 
-[node name="ResumeMarginContainer" type="MarginContainer" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer"]
+[node name="ResumeMarginContainer" type="MarginContainer" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer" unique_id=979711485]
 layout_mode = 2
 theme_override_constants/margin_left = 50
 theme_override_constants/margin_right = 50
 
-[node name="ResumeTextureButton" type="TextureButton" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer/ResumeMarginContainer"]
+[node name="ResumeTextureButton" type="TextureButton" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer/ResumeMarginContainer" unique_id=609957741]
 unique_name_in_owner = true
 layout_mode = 2
 toggle_mode = true
@@ -315,12 +315,12 @@ texture_pressed = ExtResource("7_25e7j")
 texture_hover = ExtResource("8_t4x03")
 stretch_mode = 5
 
-[node name="SaveMarginContainer" type="MarginContainer" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer"]
+[node name="SaveMarginContainer" type="MarginContainer" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer" unique_id=1399226892]
 layout_mode = 2
 theme_override_constants/margin_left = 50
 theme_override_constants/margin_right = 50
 
-[node name="SaveTextureButton" type="TextureButton" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer/SaveMarginContainer"]
+[node name="SaveTextureButton" type="TextureButton" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer/SaveMarginContainer" unique_id=1581715491]
 unique_name_in_owner = true
 layout_mode = 2
 toggle_mode = true
@@ -330,12 +330,12 @@ texture_pressed = ExtResource("10_srvxn")
 texture_hover = ExtResource("11_sqtar")
 stretch_mode = 5
 
-[node name="LoadMarginContainer" type="MarginContainer" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer"]
+[node name="LoadMarginContainer" type="MarginContainer" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer" unique_id=499500797]
 layout_mode = 2
 theme_override_constants/margin_left = 50
 theme_override_constants/margin_right = 50
 
-[node name="LoadTextureButton" type="TextureButton" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer/LoadMarginContainer"]
+[node name="LoadTextureButton" type="TextureButton" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer/LoadMarginContainer" unique_id=855392550]
 unique_name_in_owner = true
 layout_mode = 2
 toggle_mode = true
@@ -345,12 +345,12 @@ texture_pressed = ExtResource("13_5vu4g")
 texture_hover = ExtResource("14_s6y8e")
 stretch_mode = 5
 
-[node name="SettingsMarginContainer" type="MarginContainer" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer"]
+[node name="SettingsMarginContainer" type="MarginContainer" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer" unique_id=818675293]
 layout_mode = 2
 theme_override_constants/margin_left = 50
 theme_override_constants/margin_right = 50
 
-[node name="SettingsTextureButton" type="TextureButton" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer/SettingsMarginContainer"]
+[node name="SettingsTextureButton" type="TextureButton" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/BoxContainer/SettingsMarginContainer" unique_id=1606718250]
 unique_name_in_owner = true
 layout_mode = 2
 toggle_mode = true
@@ -360,7 +360,7 @@ texture_pressed = ExtResource("16_37dvx")
 texture_hover = ExtResource("17_p5dy6")
 stretch_mode = 5
 
-[node name="ExitMarginContainer" type="MarginContainer" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect"]
+[node name="ExitMarginContainer" type="MarginContainer" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect" unique_id=222421386]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -372,14 +372,14 @@ grow_vertical = 2
 theme_override_constants/margin_left = 50
 theme_override_constants/margin_right = 50
 
-[node name="ExitTextureButton" type="TextureButton" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/ExitMarginContainer"]
+[node name="ExitTextureButton" type="TextureButton" parent="BackgroundColorRect/PauseMenuMarginContainer/BackdropColorRect/BackdropButton/ColorRect/ExitMarginContainer" unique_id=850465651]
 unique_name_in_owner = true
 layout_mode = 2
 texture_normal = ExtResource("18_o7tkd")
 texture_hover = ExtResource("12_cuhxg")
 stretch_mode = 5
 
-[node name="NewHardwareMarginContainer" type="MarginContainer" parent="BackgroundColorRect"]
+[node name="NewHardwareMarginContainer" type="MarginContainer" parent="BackgroundColorRect" unique_id=674298004]
 unique_name_in_owner = true
 visible = false
 layout_mode = 1
@@ -390,11 +390,11 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("21_5vu4g")
 
-[node name="BackdropColorRect" type="ColorRect" parent="BackgroundColorRect/NewHardwareMarginContainer"]
+[node name="BackdropColorRect" type="ColorRect" parent="BackgroundColorRect/NewHardwareMarginContainer" unique_id=431342824]
 layout_mode = 2
 color = Color(0, 0, 0, 0.5)
 
-[node name="BackdropButton" type="Button" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect"]
+[node name="BackdropButton" type="Button" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect" unique_id=1901302478]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -403,7 +403,7 @@ grow_horizontal = 2
 grow_vertical = 2
 flat = true
 
-[node name="SelectHardwareMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton"]
+[node name="SelectHardwareMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton" unique_id=1954978015]
 unique_name_in_owner = true
 visible = false
 layout_mode = 1
@@ -418,22 +418,22 @@ theme_override_constants/margin_right = 60
 theme_override_constants/margin_bottom = 30
 script = ExtResource("22_s1tv7")
 
-[node name="MarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer" unique_id=342983180]
 layout_mode = 2
 
-[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer"]
+[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer" unique_id=721697705]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_constants/separation = 0
 vertical = true
 
-[node name="HeaderColorRect" type="ColorRect" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer"]
+[node name="HeaderColorRect" type="ColorRect" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer" unique_id=752266571]
 custom_minimum_size = Vector2(0, 55)
 layout_mode = 2
 color = Color(0.392157, 0.709804, 0.964706, 1)
 
-[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/HeaderColorRect"]
+[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/HeaderColorRect" unique_id=1633393459]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -441,11 +441,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="CloseButtonMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer"]
+[node name="CloseButtonMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer" unique_id=286973356]
 layout_mode = 2
 theme_override_constants/margin_left = 10
 
-[node name="CloseButton" type="Button" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer/CloseButtonMarginContainer"]
+[node name="CloseButton" type="Button" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer/CloseButtonMarginContainer" unique_id=1316866247]
 custom_minimum_size = Vector2(36, 36)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -454,11 +454,11 @@ theme = SubResource("Theme_p5dy6")
 icon = ExtResource("22_5vu4g")
 icon_alignment = 1
 
-[node name="TitleMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer"]
+[node name="TitleMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer" unique_id=2135384576]
 layout_mode = 2
 theme_override_constants/margin_left = 10
 
-[node name="RichTextLabel" type="RichTextLabel" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer/TitleMarginContainer"]
+[node name="RichTextLabel" type="RichTextLabel" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer/TitleMarginContainer" unique_id=755816455]
 custom_minimum_size = Vector2(424, 0)
 layout_mode = 2
 theme_override_fonts/normal_font = ExtResource("22_s6y8e")
@@ -472,11 +472,11 @@ scroll_active = false
 autowrap_mode = 0
 vertical_alignment = 1
 
-[node name="BodyColorRect" type="ColorRect" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer"]
+[node name="BodyColorRect" type="ColorRect" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer" unique_id=1312458371]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="ScrollContainer" type="ScrollContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/BodyColorRect"]
+[node name="ScrollContainer" type="ScrollContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/BodyColorRect" unique_id=1055725787]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -484,7 +484,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/BodyColorRect/ScrollContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/BodyColorRect/ScrollContainer" unique_id=220410949]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -493,16 +493,16 @@ theme_override_constants/margin_top = 30
 theme_override_constants/margin_right = 50
 theme_override_constants/margin_bottom = 40
 
-[node name="SelectHardwareFlowContainer" type="FlowContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/BodyColorRect/ScrollContainer/MarginContainer"]
+[node name="SelectHardwareFlowContainer" type="FlowContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/BodyColorRect/ScrollContainer/MarginContainer" unique_id=518320433]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/h_separation = 40
 theme_override_constants/v_separation = 30
 
-[node name="SelectHardwareButton" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/BodyColorRect/ScrollContainer/MarginContainer/SelectHardwareFlowContainer" instance=ExtResource("27_s1tv7")]
+[node name="SelectHardwareButton" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectHardwareMarginContainer/MarginContainer/BoxContainer/BodyColorRect/ScrollContainer/MarginContainer/SelectHardwareFlowContainer" unique_id=1662464349 instance=ExtResource("27_s1tv7")]
 layout_mode = 2
 
-[node name="SelectArchitectureMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton"]
+[node name="SelectArchitectureMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton" unique_id=315003592]
 unique_name_in_owner = true
 visible = false
 layout_mode = 1
@@ -517,22 +517,22 @@ theme_override_constants/margin_right = 60
 theme_override_constants/margin_bottom = 30
 script = ExtResource("28_p5dy6")
 
-[node name="MarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer" unique_id=1331977496]
 layout_mode = 2
 
-[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer"]
+[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer" unique_id=502554972]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_constants/separation = 0
 vertical = true
 
-[node name="HeaderColorRect" type="ColorRect" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer"]
+[node name="HeaderColorRect" type="ColorRect" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer" unique_id=718235370]
 custom_minimum_size = Vector2(0, 55)
 layout_mode = 2
 color = Color(0.392157, 0.709804, 0.964706, 1)
 
-[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/HeaderColorRect"]
+[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/HeaderColorRect" unique_id=728448576]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -540,11 +540,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="CloseButtonMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer"]
+[node name="CloseButtonMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer" unique_id=560099627]
 layout_mode = 2
 theme_override_constants/margin_left = 10
 
-[node name="CloseButton" type="Button" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer/CloseButtonMarginContainer"]
+[node name="CloseButton" type="Button" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer/CloseButtonMarginContainer" unique_id=1381978156]
 custom_minimum_size = Vector2(36, 36)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -553,11 +553,11 @@ theme = SubResource("Theme_p5dy6")
 icon = ExtResource("22_5vu4g")
 icon_alignment = 1
 
-[node name="TitleMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer"]
+[node name="TitleMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer" unique_id=1616018026]
 layout_mode = 2
 theme_override_constants/margin_left = 10
 
-[node name="RichTextLabel" type="RichTextLabel" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer/TitleMarginContainer"]
+[node name="RichTextLabel" type="RichTextLabel" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/HeaderColorRect/BoxContainer/TitleMarginContainer" unique_id=1836201526]
 custom_minimum_size = Vector2(424, 0)
 layout_mode = 2
 theme_override_fonts/normal_font = ExtResource("22_s6y8e")
@@ -571,11 +571,11 @@ scroll_active = false
 autowrap_mode = 0
 vertical_alignment = 1
 
-[node name="BodyColorRect" type="ColorRect" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer"]
+[node name="BodyColorRect" type="ColorRect" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer" unique_id=1513932808]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect"]
+[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect" unique_id=342327809]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -583,30 +583,30 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="InfoMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer"]
+[node name="InfoMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer" unique_id=687699633]
 layout_mode = 2
 theme_override_constants/margin_left = 10
 theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer"]
+[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer" unique_id=808411561]
 layout_mode = 2
 alignment = 1
 vertical = true
 
-[node name="MaxClockSpeedMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer"]
+[node name="MaxClockSpeedMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer" unique_id=380882534]
 layout_mode = 2
 theme_override_constants/margin_top = 20
 theme_override_constants/margin_bottom = 20
 
-[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MaxClockSpeedMarginContainer"]
+[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MaxClockSpeedMarginContainer" unique_id=606832635]
 layout_mode = 2
 theme_override_constants/separation = 0
 alignment = 1
 vertical = true
 
-[node name="Label" type="Label" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MaxClockSpeedMarginContainer/BoxContainer"]
+[node name="Label" type="Label" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MaxClockSpeedMarginContainer/BoxContainer" unique_id=230931857]
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("22_s6y8e")
@@ -614,7 +614,7 @@ theme_override_font_sizes/font_size = 14
 text = "Maximum clock speed:"
 horizontal_alignment = 1
 
-[node name="MaxClockSpeedLabel" type="Label" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MaxClockSpeedMarginContainer/BoxContainer"]
+[node name="MaxClockSpeedLabel" type="Label" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MaxClockSpeedMarginContainer/BoxContainer" unique_id=20889832]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
@@ -623,17 +623,17 @@ theme_override_font_sizes/font_size = 14
 text = "200 kHz"
 horizontal_alignment = 1
 
-[node name="ProcessNodeMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer"]
+[node name="ProcessNodeMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer" unique_id=1875901755]
 layout_mode = 2
 theme_override_constants/margin_top = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/ProcessNodeMarginContainer"]
+[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/ProcessNodeMarginContainer" unique_id=453585094]
 layout_mode = 2
 alignment = 1
 vertical = true
 
-[node name="Label" type="Label" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/ProcessNodeMarginContainer/BoxContainer"]
+[node name="Label" type="Label" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/ProcessNodeMarginContainer/BoxContainer" unique_id=1009187708]
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("22_s6y8e")
@@ -641,24 +641,24 @@ theme_override_font_sizes/font_size = 16
 text = "Process Node"
 horizontal_alignment = 1
 
-[node name="ProcessNodeOptionButton" type="OptionButton" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/ProcessNodeMarginContainer/BoxContainer"]
+[node name="ProcessNodeOptionButton" type="OptionButton" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/ProcessNodeMarginContainer/BoxContainer" unique_id=1327324454]
 unique_name_in_owner = true
 layout_mode = 2
 theme = SubResource("Theme_o7tkd")
 allow_reselect = true
 
-[node name="MultiplierMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer"]
+[node name="MultiplierMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer" unique_id=798612188]
 layout_mode = 2
 theme_override_constants/margin_top = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MultiplierMarginContainer"]
+[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MultiplierMarginContainer" unique_id=304877060]
 layout_mode = 2
 theme_override_constants/separation = 0
 alignment = 1
 vertical = true
 
-[node name="DesignSpeedLabel" type="Label" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MultiplierMarginContainer/BoxContainer"]
+[node name="DesignSpeedLabel" type="Label" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MultiplierMarginContainer/BoxContainer" unique_id=331302627]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
@@ -667,7 +667,7 @@ theme_override_font_sizes/font_size = 14
 text = "Design speed: 100%"
 horizontal_alignment = 1
 
-[node name="UnitCostLabel" type="Label" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MultiplierMarginContainer/BoxContainer"]
+[node name="UnitCostLabel" type="Label" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MultiplierMarginContainer/BoxContainer" unique_id=620387487]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
@@ -676,7 +676,7 @@ theme_override_font_sizes/font_size = 14
 text = "Unit cost: 100%"
 horizontal_alignment = 1
 
-[node name="Label" type="Label" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MultiplierMarginContainer/BoxContainer"]
+[node name="Label" type="Label" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MultiplierMarginContainer/BoxContainer" unique_id=1687937815]
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("22_s6y8e")
@@ -684,7 +684,7 @@ theme_override_font_sizes/font_size = 14
 text = "Possible clock speeds:"
 horizontal_alignment = 1
 
-[node name="ClockRangeLabel" type="Label" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MultiplierMarginContainer/BoxContainer"]
+[node name="ClockRangeLabel" type="Label" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/InfoMarginContainer/BoxContainer/MultiplierMarginContainer/BoxContainer" unique_id=871700501]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
@@ -693,7 +693,7 @@ theme_override_font_sizes/font_size = 14
 text = "100 kHz - 600 kHz"
 horizontal_alignment = 1
 
-[node name="ArchitectureMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer"]
+[node name="ArchitectureMarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer" unique_id=340579553]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/margin_left = 20
@@ -701,20 +701,20 @@ theme_override_constants/margin_top = 20
 theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 
-[node name="SelectArchitectureFlowContainer" type="FlowContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/ArchitectureMarginContainer"]
+[node name="SelectArchitectureFlowContainer" type="FlowContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/ArchitectureMarginContainer" unique_id=1307346659]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/h_separation = 40
 theme_override_constants/v_separation = 30
 
-[node name="SelectArchitectureButtonMarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/ArchitectureMarginContainer/SelectArchitectureFlowContainer" instance=ExtResource("30_81iov")]
+[node name="SelectArchitectureButtonMarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/BodyColorRect/BoxContainer/ArchitectureMarginContainer/SelectArchitectureFlowContainer" unique_id=1462760018 instance=ExtResource("30_81iov")]
 layout_mode = 2
 
-[node name="FooterColorRect" type="ColorRect" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer"]
+[node name="FooterColorRect" type="ColorRect" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer" unique_id=1493918500]
 custom_minimum_size = Vector2(0, 70)
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/FooterColorRect"]
+[node name="MarginContainer" type="MarginContainer" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/FooterColorRect" unique_id=1735056617]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -726,13 +726,13 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="BackButton" type="Button" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/FooterColorRect/MarginContainer"]
+[node name="BackButton" type="Button" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/FooterColorRect/MarginContainer" unique_id=1427789325]
 layout_mode = 2
 size_flags_horizontal = 0
 theme = SubResource("Theme_rynmh")
 text = "BACK"
 
-[node name="DoneButton" type="Button" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/FooterColorRect/MarginContainer"]
+[node name="DoneButton" type="Button" parent="BackgroundColorRect/NewHardwareMarginContainer/BackdropColorRect/BackdropButton/SelectArchitectureMarginContainer/MarginContainer/BoxContainer/FooterColorRect/MarginContainer" unique_id=671617028]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 8
@@ -740,20 +740,20 @@ theme = SubResource("Theme_rynmh")
 disabled = true
 text = "DONE"
 
-[node name="HeaderMarginContainer" type="MarginContainer" parent="BackgroundColorRect"]
+[node name="HeaderMarginContainer" type="MarginContainer" parent="BackgroundColorRect" unique_id=1574604843]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
 offset_bottom = 60.0
 grow_horizontal = 2
 
-[node name="ColorRect" type="ColorRect" parent="BackgroundColorRect/HeaderMarginContainer"]
+[node name="ColorRect" type="ColorRect" parent="BackgroundColorRect/HeaderMarginContainer" unique_id=1581340165]
 custom_minimum_size = Vector2(0, 60)
 layout_mode = 2
 size_flags_vertical = 0
 color = Color(0.129412, 0.588235, 0.952941, 1)
 
-[node name="TimeMarginContainer" type="MarginContainer" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect"]
+[node name="TimeMarginContainer" type="MarginContainer" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect" unique_id=959982729]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -763,13 +763,13 @@ size_flags_horizontal = 0
 theme_override_constants/margin_left = 5
 theme_override_constants/margin_right = 5
 
-[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer"]
+[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer" unique_id=1153258844]
 layout_mode = 2
 size_flags_horizontal = 0
 theme_override_constants/separation = 2
 vertical = true
 
-[node name="DateRichTextLabel" type="RichTextLabel" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer/BoxContainer"]
+[node name="DateRichTextLabel" type="RichTextLabel" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer/BoxContainer" unique_id=904745496]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 0
@@ -783,14 +783,14 @@ autowrap_mode = 0
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="TimeButtonsBoxContainer" type="BoxContainer" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer/BoxContainer"]
+[node name="TimeButtonsBoxContainer" type="BoxContainer" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer/BoxContainer" unique_id=1454610127]
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer/BoxContainer/TimeButtonsBoxContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer/BoxContainer/TimeButtonsBoxContainer" unique_id=1689200635]
 layout_mode = 2
 theme_override_constants/margin_left = 25
 
-[node name="Speed1TextureButton" type="TextureButton" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer/BoxContainer/TimeButtonsBoxContainer"]
+[node name="Speed1TextureButton" type="TextureButton" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer/BoxContainer/TimeButtonsBoxContainer" unique_id=1281483497]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(20, 20)
 layout_mode = 2
@@ -801,7 +801,7 @@ texture_pressed = ExtResource("5_407ns")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="Speed2TextureButton" type="TextureButton" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer/BoxContainer/TimeButtonsBoxContainer"]
+[node name="Speed2TextureButton" type="TextureButton" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer/BoxContainer/TimeButtonsBoxContainer" unique_id=735552434]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(24, 20)
 layout_mode = 2
@@ -812,7 +812,7 @@ texture_pressed = ExtResource("7_pv71h")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="Speed3TextureButton" type="TextureButton" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer/BoxContainer/TimeButtonsBoxContainer"]
+[node name="Speed3TextureButton" type="TextureButton" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer/BoxContainer/TimeButtonsBoxContainer" unique_id=1581937855]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(32, 20)
 layout_mode = 2
@@ -823,7 +823,7 @@ texture_pressed = ExtResource("9_m6b5a")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="Speed0TextureButton" type="TextureButton" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer/BoxContainer/TimeButtonsBoxContainer"]
+[node name="Speed0TextureButton" type="TextureButton" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/TimeMarginContainer/BoxContainer/TimeButtonsBoxContainer" unique_id=1378360733]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(20, 20)
 layout_mode = 2
@@ -835,7 +835,7 @@ texture_pressed = ExtResource("9_w3w6i")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="TaskBoxContainer" type="BoxContainer" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect"]
+[node name="TaskBoxContainer" type="BoxContainer" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect" unique_id=94007202]
 layout_mode = 1
 anchors_preset = 13
 anchor_left = 0.5
@@ -844,7 +844,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="StatsMarginContainer" type="MarginContainer" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect"]
+[node name="StatsMarginContainer" type="MarginContainer" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect" unique_id=1384417927]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -856,12 +856,12 @@ size_flags_horizontal = 8
 theme_override_constants/margin_left = 5
 theme_override_constants/margin_right = 5
 
-[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/StatsMarginContainer"]
+[node name="BoxContainer" type="BoxContainer" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/StatsMarginContainer" unique_id=1610970353]
 layout_mode = 2
 theme_override_constants/separation = -5
 vertical = true
 
-[node name="ProfitRichTextLabel" type="RichTextLabel" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/StatsMarginContainer/BoxContainer"]
+[node name="ProfitRichTextLabel" type="RichTextLabel" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/StatsMarginContainer/BoxContainer" unique_id=1364877209]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 8
@@ -875,7 +875,7 @@ autowrap_mode = 0
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="PopularityRichTextLabel" type="RichTextLabel" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/StatsMarginContainer/BoxContainer"]
+[node name="PopularityRichTextLabel" type="RichTextLabel" parent="BackgroundColorRect/HeaderMarginContainer/ColorRect/StatsMarginContainer/BoxContainer" unique_id=1643056840]
 layout_mode = 2
 size_flags_horizontal = 8
 theme_override_fonts/normal_font = ExtResource("10_t4x03")
@@ -888,7 +888,7 @@ autowrap_mode = 0
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="DropdownMarginContainer" type="MarginContainer" parent="BackgroundColorRect"]
+[node name="DropdownMarginContainer" type="MarginContainer" parent="BackgroundColorRect" unique_id=1681942627]
 unique_name_in_owner = true
 visible = false
 layout_mode = 0
@@ -898,18 +898,18 @@ offset_right = 552.0
 offset_bottom = 328.0
 script = ExtResource("13_mesn4")
 
-[node name="ColorRect" type="ColorRect" parent="BackgroundColorRect/DropdownMarginContainer"]
+[node name="ColorRect" type="ColorRect" parent="BackgroundColorRect/DropdownMarginContainer" unique_id=1298504835]
 layout_mode = 2
 color = Color(0.352941, 0.690196, 0.964706, 1)
 
-[node name="DropdownBoxContainer" type="BoxContainer" parent="BackgroundColorRect/DropdownMarginContainer"]
+[node name="DropdownBoxContainer" type="BoxContainer" parent="BackgroundColorRect/DropdownMarginContainer" unique_id=1576300396]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 0
 theme_override_constants/separation = 0
 vertical = true
 
-[node name="DropdownButton" parent="BackgroundColorRect/DropdownMarginContainer/DropdownBoxContainer" instance=ExtResource("39_o7tkd")]
+[node name="DropdownButton" parent="BackgroundColorRect/DropdownMarginContainer/DropdownBoxContainer" unique_id=1619525819 instance=ExtResource("39_o7tkd")]
 layout_mode = 2
 
 [connection signal="pressed" from="BackgroundColorRect/BackgroundButton" to="." method="_on_background_button_pressed"]

@@ -5,14 +5,15 @@ extends MarginContainer
 @onready var select_architecture_button = preload("res://scenes/gameplay/select_architecture_button.tscn")
 
 # Add setter for "visible" property
-func _set(property, _value):
+func _set(property, _value) -> bool:
 	match property:
 		"visible":
 			if (_value == true):
-				if (update_select_architecture_list() < 1): # return to Screens.OFFICE if theres nothing to display
+				if (update_select_architecture_list() < 1):
 					gameplay.active_screen = gameplay.Screens.OFFICE
-				elif(update_process_node_list() < 1):
+				elif (update_process_node_list() < 1):
 					gameplay.active_screen = gameplay.Screens.OFFICE
+	return false
 
 ## Updates the process node list
 func update_process_node_list():

@@ -1,4 +1,4 @@
-[gd_resource type="LabelSettings" load_steps=23 format=4 uid="uid://5bef3mnr8xka"]
+[gd_resource type="LabelSettings" format=4 uid="uid://5bef3mnr8xka"]
 
 [sub_resource type="Image" id="Image_f7yhc"]
 data = {
@@ -196,6 +196,15 @@ style_name = "Bold"
 font_style = 1
 font_weight = 700
 msdf_pixel_range = 8
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 18.0
 cache/0/16/0/descent = 6.0
 cache/0/16/0/underline_position = 4.04688

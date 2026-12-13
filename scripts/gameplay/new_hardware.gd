@@ -4,14 +4,15 @@ class_name NewHardware extends MarginContainer
 
 var selected_hardware: Classes.Hardware
 var selected_architecture: Classes.Architecture
-var selected_process_node: Classes.ProcessMode
+var selected_process_node: Classes.ProcessNode
 
 # Add setter for "visible" property
-func _set(property, _value):
+func _set(property, _value) -> bool:
 	match property:
 		"visible":
 			if (_value == true):
 				active_screen = Screens.SELECT_HARDWARE
+	return false
 
 enum Screens {SELECT_HARDWARE, SELECT_ARCHITECTURE, DESIGN}
 

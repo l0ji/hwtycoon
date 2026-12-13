@@ -64,58 +64,58 @@ class ProcessNode:
 class DateTime:
 	const days_in_year: float = 360  # NOTE: original game's year only had 360 days
 	const months_in_year: float = 12
-	const days_in_month: float = days_in_year / months_in_year
-	
-	signal changed  ## This signal is called when the day count is changed.
-	signal day_incremented ## This signal is called when the day increases by 1.
-	signal month_incremented ## This signal is called when the month increases by 1.
-	signal year_incremented ## This signal is called when the year increases by 1.
-	
-	var count: float = 1: ## Total days elapsed. D1/M1/Y0001 == 0 days.
+	const days_in_month: float = 30
+
+	signal changed
+	signal day_incremented
+	signal month_incremented
+	signal year_incremented
+
+	var count: float = 1:  ## Total days elapsed. D1/M1/Y0 == 0 days.
 		set(value):
-			var old_day = day
+			var old_count = count
 			var old_month = month
 			var old_year = year
 			count = value
 			changed.emit(count)
-			if (day == old_day + 1):
+			if (floor(count) > floor(old_count)):
 				day_incremented.emit(day)
-			if (month == old_month + 1):
+			if (month != old_month):
 				month_incremented.emit(month)
-			if (year == old_year + 1):
+			if (year != old_year):
 				year_incremented.emit(year)
-	
-	var day: float: ## The current day of the month
+
+	var day: float:  ## The current day of the month (1-30)
 		set(value):
-			count = (count - (count - (year * days_in_year) - (month * days_in_month)) + value) - 1 # Subtract 1 to account for the Fencepost problem.
+			count += value - day
 		get:
-			return count - (year * days_in_year) - (month * days_in_month) + 1
-	
-	var month: float: ## The current month of the year
+			return fposmod(floor(count), days_in_month) + 1
+
+	var month: float:  ## The current month of the year (1-12)
 		set(value):
-			count = (count - (floor((count - (year * days_in_year)) / (days_in_month)) * days_in_month) + (value * days_in_month)) - 1 # count - current month as days + new month as days # Subtract 1 to account for the Fencepost problem.
+			count += (value - month) * days_in_month
 		get:
-			return floor((count - (year * days_in_year)) / (days_in_month)) + 1 # remainder of (count / days_in_year) / days in month
-	
-	var year: float: ## The current year
+			return floor(fposmod(floor(count), days_in_year) / days_in_month) + 1
+
+	var year: float:  ## The current year
 		set(value):
-			count = (count - (floor(count / days_in_year) * days_in_year) + (value * days_in_year)) - 1 # count - current year as days + new year as days # Subtract 1 to account for the Fencepost problem.
+			count += (value - year) * days_in_year
 		get:
-			return floor(count / days_in_year)
-	
-	func increment(_amount_days: int = 1): ## Increment DateTime by amount_days
+			return floor(floor(count) / days_in_year)
+
+	func increment(_amount_days: int = 1):  ## Increment DateTime by amount_days
 		count += _amount_days
-	
-	func dict_to_day_count(dict: Dictionary): ## Converts a Day Month Year dict to a count of days.
+
+	func dict_to_day_count(dict: Dictionary):  ## Converts a Day Month Year dict to a count of days.
 		var value: float = 0
 		value += dict["year"] * days_in_year
-		value += dict["month"] * days_in_month - days_in_month
+		value += (dict["month"] - 1) * days_in_month
 		value += dict["day"] - 1
 		return value
-	
+
 	func count_to_string():
-		return ("D%d/M%d/Y%d" % [day+30, month, year])
-	
+		return ("D%d/M%d/Y%d" % [day, month, year])
+
 	func print_to_console(string: String):
 		print("%d %s %s" % [count, count_to_string(), string])
 
