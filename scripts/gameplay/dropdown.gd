@@ -4,7 +4,7 @@ extends MarginContainer
 @onready var dropdown_button = preload("res://scenes/gameplay/dropdown_button.tscn")
 
 # Add setter for "visible" property
-func _set(property, _value):
+func _set(property, _value) -> bool:
 	match property:
 		"visible":
 			if (_value == true):
@@ -12,6 +12,7 @@ func _set(property, _value):
 					self.position = get_viewport().get_mouse_position()
 				else:
 					gameplay.active_screen = gameplay.Screens.OFFICE
+	return false
 
 ## Updates the dropdown list
 func update_dropdown_list(): 

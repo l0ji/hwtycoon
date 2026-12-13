@@ -5,12 +5,13 @@ extends MarginContainer
 @onready var select_hardware_button = preload("res://scenes/gameplay/select_hardware_button.tscn")
 
 # Add setter for "visible" property
-func _set(property, _value):
+func _set(property, _value) -> bool:
 	match property:
 		"visible":
 			if (_value == true):
 				if (update_select_hardware_list() < 1):
 					gameplay.active_screen = gameplay.Screens.OFFICE
+	return false
 
 ## Updates the hardware list
 func update_select_hardware_list():

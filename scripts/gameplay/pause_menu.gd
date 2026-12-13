@@ -4,7 +4,7 @@ extends MarginContainer
 @onready var gameplay: Gameplay = get_tree().current_scene
 
 # Add setter for "visible" property
-func _set(property, _value):
+func _set(property, _value) -> bool:
 	match property:
 		"visible":
 			if (_value == true):
@@ -13,6 +13,7 @@ func _set(property, _value):
 				%LoadTextureButton.button_pressed = false
 				%SettingsTextureButton.button_pressed = false
 				%ExitTextureButton.button_pressed = false
+	return false
 
 
 func _on_resume_texture_button_toggled(toggled_on):

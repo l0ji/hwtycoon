@@ -166,7 +166,7 @@ func _ready():
 
 func _process(_delta):
 	%DateRichTextLabel.text = "%s" % [date_time.count_to_string()]
-	%ProfitRichTextLabel.text = "$%sk" % snapped((Global.player_company.profit/1000.1),0.01)
+	%ProfitRichTextLabel.text = "$%sk" % snapped((Global.player_company.profit/1000.0),0.01)
 
 
 func _on_date_time_changed(value):
@@ -199,12 +199,15 @@ func _on_month_incremented(_month):
 
 
 func _on_year_incremented(_year):
+	print("DEBUG tahun %d, annual_profit = %s" % [_year, finances.annual_profit])
+	# Pajak hanya dikenakan kalau profit tahunan >= 1000
 	if (finances.annual_profit >= 1000):
-		var tax_rate = Global.player_company.tax_rate # The yearly tax rate. Value set by PlayerCompany.
-		var tax = finances.annual_profit * tax_rate
+		var tax = finances.annual_profit * Global.player_company.tax_rate # Value set by PlayerCompany.
 		finances.expenses += tax
-		finances.annual_profit = 0 # Reset annual_profit each year.
-		finances.annual_expenses = 0 # Reset annual_expenses each year.
+		# Reset total tahunan setiap tahun, apa pun hasilnya.
+	# annual_profit dihitung otomatis oleh setter, jadi tidak perlu diisi manual.
+	finances.annual_income = 0
+	finances.annual_expenses = 0
 
 
 func _on_timer_timeout():

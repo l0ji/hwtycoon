@@ -4,8 +4,12 @@ class_name NewHardware extends MarginContainer
 
 var selected_hardware: Classes.Hardware
 var selected_architecture: Classes.Architecture
-var selected_process_node: Classes.ProcessMode
+var selected_process_node: Classes.ProcessNode
 
+func _ready():
+	selected_process_node = Classes.ProcessNode.new()
+	print("OK: ", selected_process_node.button_text)
+	
 # Add setter for "visible" property
 func _set(property, _value):
 	match property:
