@@ -6,16 +6,13 @@ var selected_hardware: Classes.Hardware
 var selected_architecture: Classes.Architecture
 var selected_process_node: Classes.ProcessNode
 
-func _ready():
-	selected_process_node = Classes.ProcessNode.new()
-	print("OK: ", selected_process_node.button_text)
-	
 # Add setter for "visible" property
-func _set(property, _value):
+func _set(property, _value) -> bool:
 	match property:
 		"visible":
 			if (_value == true):
 				active_screen = Screens.SELECT_HARDWARE
+	return false
 
 enum Screens {SELECT_HARDWARE, SELECT_ARCHITECTURE, DESIGN}
 

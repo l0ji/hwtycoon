@@ -21,17 +21,17 @@ func _on_resume_texture_button_toggled(toggled_on):
 		gameplay.active_screen = gameplay.Screens.OFFICE
 
 
-func _on_save_texture_button_toggled(toggled_on):
+func _on_save_texture_button_toggled(_toggled_on):
 	push_error("Not implemented")
 	pass # Replace with function body.
 
 
-func _on_load_texture_button_toggled(toggled_on):
+func _on_load_texture_button_toggled(_toggled_on):
 	push_error("Not implemented")
 	pass # Replace with function body.
 
 
-func _on_settings_texture_button_toggled(toggled_on):
+func _on_settings_texture_button_toggled(_toggled_on):
 	push_error("Not implemented")
 	pass # Replace with function body.
 
