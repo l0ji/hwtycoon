@@ -199,12 +199,12 @@ func _on_month_incremented(_month):
 
 
 func _on_year_incremented(_year):
-	print("DEBUG tahun %d, annual_profit = %s" % [_year, finances.annual_profit])
 	# Pajak hanya dikenakan kalau profit tahunan >= 1000
 	if (finances.annual_profit >= 1000):
 		var tax = finances.annual_profit * Global.player_company.tax_rate # Value set by PlayerCompany.
 		finances.expenses += tax
-		# Reset total tahunan setiap tahun, apa pun hasilnya.
+	
+	# Reset total tahunan setiap tahun, apa pun hasilnya.
 	# annual_profit dihitung otomatis oleh setter, jadi tidak perlu diisi manual.
 	finances.annual_income = 0
 	finances.annual_expenses = 0
